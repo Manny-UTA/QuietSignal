@@ -1,0 +1,13 @@
+{
+  "user_id": "string",
+  "window_days": 14,
+  "signals": {
+    "avg_response_latency_sec": 0,
+    "p90_response_latency_sec": 0,
+    "latency_trend_pct": 0,
+    "calendar_load_hours_per_week": 0,
+    "calendar_trend_pct": 0,
+    "sentiment_avg": 0.0,
+    "sentiment_trend": "upward | stable | downward"
+  }
+}

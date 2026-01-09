@@ -1,0 +1,7 @@
+{
+  "risk_level": "low | moderate | elevated",
+  "confidence": 0.0,
+  "drivers": [],
+  "recommendations": [],
+  "disclaimer": "This is not a medical diagnosis."
+}
