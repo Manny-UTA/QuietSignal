@@ -1,0 +1,1 @@
+WINDOW_DAYS = 7
